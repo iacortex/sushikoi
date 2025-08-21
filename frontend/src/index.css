@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* Titulares elegantes */
+h1, h2, h3, h4 {
+  @apply font-bold text-slate-900;
+}
+
+/* Colores personalizados */
+.text-primary {
+  color: #d62828;
+}
+
+.bg-primary {
+  background-color: #d62828;
+}
+
+.border-primary {
+  border-color: #d62828;
+}
+
+/* Ocultar scrollbars */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
